@@ -211,7 +211,7 @@
       "tipo": "pratica",
       "titulo": "Práctica",
       "sub": "Primero en Horizonte, para entrenar. Después en tu proceso, para valer.",
-      "fonte": "Pieza del laboratorio: <a href=\"https://linnoff88-dev.github.io/ de WhatsApp de Horizonte</a> (prompt, configuración y conversaciones).",
+      "fonte": "Pieza del laboratorio: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/ de WhatsApp de Horizonte</a> (prompt, configuración y conversaciones).",
       "exercicios": [
         {
           "id": "e1",
@@ -319,17 +319,17 @@
       "links": [
         {
           "t": "Laboratorio Horizonte: el agente de WhatsApp (empresa ficticia de estudio)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "chat"
         },
         {
           "t": "Laboratorio Horizonte: inventario de TI y encuesta interna (F12)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "lista"
         },
         {
           "t": "Kit del Arquitecto de Agentes: la especificación de un agente en una página",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "arquivo"
         },
         {

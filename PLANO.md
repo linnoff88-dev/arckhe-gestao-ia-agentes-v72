@@ -3,7 +3,7 @@
 Curso G3 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ.pro/gestao-ia/), **piloto** da formaçêo: define tom, estrutura e qualidade dos outros 5 (G0, G1, G2, G4, G5). Contrato: tabela G3 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Competências da área: **3 Delegaçêo** e **4 Orquestraçêo** (módulos 5 e 6 da área).
 
 **Aluno:** gestor de área, dono de PME, líder de operações. Nêo programa: administra agentes.
-**Caso condutor:** Horizonte Distribuidora (`https://linnoff88-dev.github.io/ empresa fictícia de estudo). O aluno é a **Patrícia Lima, gerente comercial**, que recebeu a **Hora** (agente de vendas no WhatsApp). Processo: pedido que chega pelo WhatsApp → conferência → separaçêo → faturamento. Colegas: Juliana (atendimento), Rafael (TI terceirizada), Carlos (dono).
+**Caso condutor:** Horizonte Distribuidora (`https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/ empresa fictícia de estudo). O aluno é a **Patrícia Lima, gerente comercial**, que recebeu a **Hora** (agente de vendas no WhatsApp). Processo: pedido que chega pelo WhatsApp → conferência → separaçêo → faturamento. Colegas: Juliana (atendimento), Rafael (TI terceirizada), Carlos (dono).
 **Falhas do lab como problemas de gestêo:** F5 desconto sem teto (alçada), F6 ordem escondida (exceçêo crítica), F7 sem registro nem aprovaçêo acima de R$ 5 mil (alçada + registro), F9 MCP que envia e apaga sem aprovaçêo (permissêo, aula 4), F11 painel sem linha de base (evidência para promover, aula 5), F12 IA na sombra (cargo sem dono, aula 1).
 **Prática dupla:** e1 na Horizonte (treino), e2 no processo do próprio aluno (para valer).
 

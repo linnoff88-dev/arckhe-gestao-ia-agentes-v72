@@ -181,7 +181,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Write Hora's to practice and your own agent's for real.",
-      "fonte": "9-section template and test cases from the <a href=\"https://linnoff88-dev.github.io/ Constitution</a> kit; conversation c-202 in the <a href=\"https://linnoff88-dev.github.io/
+      "fonte": "9-section template and test cases from the <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/ Constitution</a> kit; conversation c-202 in the <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
       "exercicios": [
         {
           "id": "e1",
@@ -278,12 +278,12 @@
       "links": [
         {
           "t": "Agent Constitution: kit with template, test cases and checker",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "arquivo"
         },
         {
           "t": "Companies of 2027 Course v6.2: managing people and agents",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "usuario"
         },
         {

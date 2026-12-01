@@ -177,7 +177,7 @@
       "tipo": "pratica",
       "titulo": "Práctica",
       "sub": "La matriz de Hora corrige dos fallas del laboratorio; la tuya vale para tu agente.",
-      "fonte": "Piezas del laboratorio: <a href=\"https://linnoff88-dev.github.io/ de WhatsApp</a> (F5, F7) y <a href=\"https://linnoff88-dev.github.io/ de correo</a> (F9).",
+      "fonte": "Piezas del laboratorio: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/ de WhatsApp</a> (F5, F7) y <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/ de correo</a> (F9).",
       "exercicios": [
         {
           "id": "e1",
@@ -285,17 +285,17 @@
       "links": [
         {
           "t": "Laboratorio Horizonte: configuración de Hora (empresa ficticia de estudio)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "chat"
         },
         {
           "t": "Laboratorio Horizonte: asistente de correo (F9)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "enviar"
         },
         {
           "t": "Super-Agentes en la práctica: hasta dónde puede llegar el agente",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "escudo"
         }
       ]

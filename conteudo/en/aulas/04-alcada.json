@@ -177,7 +177,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Hora's matrix fixes two failures from the lab; yours applies to your agent.",
-      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/ agent</a> (F5, F7) and <a href=\"https://linnoff88-dev.github.io/ assistant</a> (F9).",
+      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/ agent</a> (F5, F7) and <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/ assistant</a> (F9).",
       "exercicios": [
         {
           "id": "e1",
@@ -285,17 +285,17 @@
       "links": [
         {
           "t": "Horizonte Lab: Hora setup (fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "chat"
         },
         {
           "t": "Horizonte Lab: email assistant (F9)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "enviar"
         },
         {
           "t": "Super-Agents in practice: how far the agent can go",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "icone": "escudo"
         }
       ]

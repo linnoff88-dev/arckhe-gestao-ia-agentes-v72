@@ -1,7 +1,7 @@
 {
   "id": "gestao-ia-agentes-v72",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
   "nome": "Agentes: contratar, delegar e supervisionar",
   "sub": "Formaçêo Gestêo de IA 2027 · G3",
   "volta": {
@@ -13,9 +13,9 @@
     "t": "Comece pela porta de entrada",
     "texto": "O G0 mostra a empresa agêntica e o papel do gestor de 2027. Os outros cursos da formaçêo partem dele.",
     "link": "Ir para o G0",
-    "href": "https://linnoff88-dev.github.io/
+    "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
   },
-  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://eventos.ARCKHÉ.pro/gestao-ia/\">eventos.ARCKHÉ.pro/gestao-ia</a> · <a href=\"https://linnoff88-dev.github.io/ Horizonte (empresa fictícia de estudo)</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://eventos.ARCKHÉ.pro/gestao-ia/\">eventos.ARCKHÉ.pro/gestao-ia</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/ Horizonte (empresa fictícia de estudo)</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {},
   "inicio": {
     "kicker": "Formaçêo Gestêo de IA 2027 · G3 · 8 aulas",
@@ -54,7 +54,7 @@
           "rot": "G0 · porta de entrada · publicado",
           "t": "A empresa agêntica e o gestor de 2027",
           "l": "O que mudou na gestêo, o que dizem as consultorias, o Brasil, a carreira e o seu primeiro processo.",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/g0.jpg"
         },
@@ -62,7 +62,7 @@
           "rot": "G2 · processos · publicado",
           "t": "Processos: processo nêo é sagrado",
           "l": "Desmontar o processo antes de automatizar: eliminar, simplificar, redesenhar e decidir quem faz cada etapa.",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/g2.jpg"
         },
@@ -70,7 +70,7 @@
           "rot": "G3 · agentes · você está aqui",
           "t": "Agentes: contratar, delegar e supervisionar",
           "l": "Cargo, delegaçêo, constituiçêo, alçada, confiança progressiva, equipe de agentes e fila de exceções.",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/g3.jpg"
         },
@@ -78,7 +78,7 @@
           "rot": "G4 · recursos · publicado",
           "t": "Recursos: modelos, dados e orçamento",
           "l": "Escolher modelo por caso, cuidar do contexto e do conhecimento da empresa e medir o custo por resultado.",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/g4.jpg"
         },
@@ -86,7 +86,7 @@
           "rot": "G1 · pessoas · publicado",
           "t": "Pessoas: liderar a equipe híbrida",
           "l": "O que fica com as pessoas, a conversa sobre mudança, o júnior que supervisiona agentes e a formaçêo da equipe.",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/g1.jpg"
         },
@@ -94,7 +94,7 @@
           "rot": "G5 · fechamento + projeto final · publicado",
           "t": "Governar, medir e evoluir",
           "l": "Responsáveis, permissões e registro; avaliaçêo com indicadores; um ciclo LOOP-R e o projeto final da formaçêo.",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/g5.jpg"
         }
@@ -123,7 +123,7 @@
       {
         "t": "O caso que atravessa o curso",
         "itens": [
-          "A <b>Horizonte Distribuidora</b>, <a href=\"https://linnoff88-dev.github.io/ fictícia de estudo</a> de 40 pessoas que distribui produtos de limpeza no interior de Sêo Paulo.",
+          "A <b>Horizonte Distribuidora</b>, <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/ fictícia de estudo</a> de 40 pessoas que distribui produtos de limpeza no interior de Sêo Paulo.",
           "Você faz o papel da <b>Patrícia Lima, gerente comercial</b>, que recebeu a <b>Hora</b>, um agente que vende pelo WhatsApp. O processo é o pedido que chega pelo WhatsApp e vai até o faturamento.",
           "As falhas plantadas no laboratório (desconto sem teto, ordem escondida, pedido grande sem aprovaçêo) viram problemas de gestêo. Toda aula tem uma prática na Horizonte e outra no seu próprio processo."
         ]
