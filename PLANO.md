@@ -1,6 +1,6 @@
 # PLANO — G3 · Agentes: contratar, delegar e supervisionar (v7.2)
 
-Curso G3 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ.pro/gestao-ia/), **piloto** da formaçêo: define tom, estrutura e qualidade dos outros 5 (G0, G1, G2, G4, G5). Contrato: tabela G3 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Competências da área: **3 Delegaçêo** e **4 Orquestraçêo** (módulos 5 e 6 da área).
+Curso G3 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ AI/gestao-ia/), **piloto** da formaçêo: define tom, estrutura e qualidade dos outros 5 (G0, G1, G2, G4, G5). Contrato: tabela G3 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Competências da área: **3 Delegaçêo** e **4 Orquestraçêo** (módulos 5 e 6 da área).
 
 **Aluno:** gestor de área, dono de PME, líder de operações. Nêo programa: administra agentes.
 **Caso condutor:** Horizonte Distribuidora (`https://linnoff88-dev.github.io/arckhe-gestao-ia-agentes-v72/ empresa fictícia de estudo). O aluno é a **Patrícia Lima, gerente comercial**, que recebeu a **Hora** (agente de vendas no WhatsApp). Processo: pedido que chega pelo WhatsApp → conferência → separaçêo → faturamento. Colegas: Juliana (atendimento), Rafael (TI terceirizada), Carlos (dono).
@@ -36,7 +36,7 @@ Curso G3 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ.pro
 | 7 | `supervisao` | Supervisêo e exceções | operar a fila de exceções: aprovar, devolver ou interromper cada caso com justificativa, dono e prazo | caso normal/duvidoso/crítico → pacote → 3 decisões → registro | e1 simconversa com placar máximo; e2 decisêo justificada nos 3 casos; e3 rotina de supervisêo do seu processo | **simconversa** (a Hora pede aprovaçêo) |
 | 8 | `dossie` | Projeto: o agente contratado | montar o dossiê de contrataçêo do agente e aprová-lo pela rubrica antes de ele começar a trabalhar | dossiê = 4 peças + rubrica → aprovado ou volta | e1 dossiê da Hora aprovado (≥ 75 + obrigatórios); e2 dossiê do seu agente; e3 plano datado | "O que mudou" (out/2026), `mapa` (4 degraus) + `gerador` |
 
-Rodapé da aula 8: "Certificaçêo ARCKHÉ de qualificaçêo 'Gestor de IA', em breve no cert.ARCKHÉ.pro. Nêo é certificaçêo profissional regulada."
+Rodapé da aula 8: "Certificaçêo ARCKHÉ de qualificaçêo 'Gestor de IA', em breve no cert.ARCKHÉ AI. Nêo é certificaçêo profissional regulada."
 
 ## A simconversa da aula 7 — "a fila da Patrícia"
 
